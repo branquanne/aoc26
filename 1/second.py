@@ -3,11 +3,7 @@ from collections import Counter
 
 def get_least_common(input: list):
     min = Counter(input)
-    return min.most_common()[-1][0]
-
-
-def remove_least_common(input: list, least_common: int):
-    return [i for i in input if i != least_common]
+    return min.most_common()[-3:]
 
 
 def main():
@@ -19,17 +15,9 @@ def main():
 
     f.close()
 
-    least_common = get_least_common(input)
+    min: list = get_least_common(input)
 
-    i1 = remove_least_common(input, least_common)
-
-    second_least_common = get_least_common(i1)
-
-    i2 = remove_least_common(i1, second_least_common)
-
-    third_least_common = get_least_common(i2)
-
-    print(least_common * second_least_common * third_least_common)
+    print(min[0][0] * min[1][0] * min[2][0])
 
 
 if __name__ == "__main__":
