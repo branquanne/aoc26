@@ -1,5 +1,9 @@
+from collections import Counter
+
+
 def get_most_common(input: list):
-    return max(set(input), key=input.count)
+    max = Counter(input)
+    return max.most_common(1)[0][0]
 
 
 def remove_most_common(input: list, most_common: int):

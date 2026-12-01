@@ -1,5 +1,9 @@
+from collections import Counter
+
+
 def get_least_common(input: list):
-    return min(set(input), key=input.count)
+    min = Counter(input)
+    return min.most_common()[-1][0]
 
 
 def remove_least_common(input: list, least_common: int):
