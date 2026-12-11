@@ -10,7 +10,7 @@ def main():
     total_distance = 0
 
     for letter in input:
-        target_pos = input.index(letter)
+        target_pos = waypoints.index(letter)
         steps = (target_pos - curr_pos) % len(waypoints)
         total_distance += steps or len(waypoints)
         curr_pos = target_pos

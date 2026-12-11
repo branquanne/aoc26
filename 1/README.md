@@ -1,5 +1,8 @@
 --- Day 1: Dusty Shed ---
 
+
+--- Part One ---
+
 "So, you know how we've been having such bad weather?" The Elf's hat is almost blown off her head as she leads you further into the outskirts of the North Pole complex. "The planes haven't been able to fly for a while, which means we're getting quite low on supplies. If we don't get new parts soon, we won't have time to make all the presents for Christmas!"
 
 She leads you around a corner and toward a building you've never been inside. "Of course, we haven't always used planes." You almost trip over a long piece of metal as she slowly pushes open a rusty door on the side of the building. It takes your vision a few moments to adjust to the darkness; at first, all you can make out is dust and cobwebs.
@@ -47,11 +50,10 @@ In this list, the three most common IDs are 76, 57, and 43. Surely, these are th
 Analyze your list of IDs. What do you get if you multiply together the three IDs which appear most often?
 
 Your puzzle answer was 41573070.
----
 
-```
-Part Two ---
-```
+
+--- Part Two ---
+
 
 That worked perfectly! The Elves quickly locate all the contraptions, apparatuses, and gizmos they need.
 
