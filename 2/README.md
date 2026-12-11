@@ -1,7 +1,8 @@
 --- Day 2: Fulminating Farmland ---
 
 
---- Part One ---
+**--- Part One ---**
+
 You ride the train to its first stop: a large farm surrounded by fields. The Elves explain that you're not actually here for anything the farm grows; apparently, this farm also collects thunder from passing storms. This explains the surprisingly rumbly crates being loaded onto the train.
 
 In an attempt to distance yourself from the noise, you take a walk and explore some of the farm. After a few minutes, you come across some Elves tinkering with an interesting-looking robot.
@@ -41,9 +42,9 @@ A robot with program vbgyor would travel a total distance of 30.
 A robot with program vvvvvv would travel a total distance of 35.
 However, the robot's actual program is much longer. Starting at a red waypoint, what distance would the program cause the robot to travel?
 
-Your puzzle answer was 3485.
+Your puzzle answer was **3485**.
 
---- Part Two ---
+**--- Part Two ---**
 
 Unfortunately, you've confirmed the Elves' suspicions: this program simply won't take the robot far enough.
 
